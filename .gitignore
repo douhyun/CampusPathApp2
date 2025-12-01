@@ -1,0 +1,33 @@
+# 빌드 결과물
+[Bb]in/
+[Oo]bj/
+Debug/
+DebugPublic/
+Release/
+x64/
+x86/
+build/
+*.obj
+*.pch
+*.pdb
+*.exe
+*.ilk
+*.lib
+*.dll
+*.log
+
+# VS 관련
+.vs/
+*.suo
+*.user
+*.rsuser
+*.userosscache
+*.sln.docstates
+
+# 기타
+*.log
+*.tlog
+ipch/
+*.opensdf
+*.sdf
+*.cachefile
